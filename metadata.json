@@ -1,0 +1,6 @@
+{
+  "name": "弱网测试仪",
+  "description": "免 Root 本地 VPN 安卓弱网测试与诊断工具，支持延迟、抖动、丢包、带宽限速与实时网络探针。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
