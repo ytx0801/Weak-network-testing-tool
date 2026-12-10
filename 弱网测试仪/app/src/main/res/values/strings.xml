@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">弱网测试仪</string>
+    <string name="nav_console">控制台</string>
+    <string name="nav_profiles">场景预设</string>
+    <string name="nav_probe">弱网探针</string>
+    <string name="nav_settings">记录设置</string>
+    <string name="vpn_channel_name">弱网模拟服务</string>
+    <string name="vpn_channel_desc">显示本地弱网 VPN 运行状态与实时流量控制</string>
+    <string name="vpn_notif_title">弱网测试仪运行中</string>
+    <string name="vpn_notif_stop">停止模拟</string>
+    <string name="vpn_permission_denied">需要授予本地 VPN 权限才能拦截和模拟设备弱网流量</string>
+</resources>
